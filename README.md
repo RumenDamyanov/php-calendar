@@ -1,9 +1,22 @@
-# php-calendar
+# **[php-calendar](https://github.com/RumenDamyanov/php-calendar) package**
 
-[![CI](https://github.com/RumenDamyanov/php-calendar/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/RumenDamyanov/php-calendar/actions/workflows/ci.yml)
+[![CI](https://github.com/RumenDamyanov/php-calendar/actions/workflows/ci.yml/badge.svg)](https://github.com/RumenDamyanov/php-calendar/actions/workflows/ci.yml)
+[![Analyze](https://github.com/RumenDamyanov/php-calendar/actions/workflows/analyze.yml/badge.svg)](https://github.com/RumenDamyanov/php-calendar/actions/workflows/analyze.yml)
+[![Style](https://github.com/RumenDamyanov/php-calendar/actions/workflows/style.yml/badge.svg)](https://github.com/RumenDamyanov/php-calendar/actions/workflows/style.yml)
+[![CodeQL](https://github.com/RumenDamyanov/php-calendar/actions/workflows/github-code-scanning/codeql/badge.svg)](https://github.com/RumenDamyanov/php-calendar/actions/workflows/github-code-scanning/codeql)
+[![Dependabot](https://github.com/RumenDamyanov/php-calendar/actions/workflows/dependabot/dependabot-updates/badge.svg)](https://github.com/RumenDamyanov/php-calendar/actions/workflows/dependabot/dependabot-updates)
 [![codecov](https://codecov.io/gh/RumenDamyanov/php-calendar/branch/master/graph/badge.svg)](https://codecov.io/gh/RumenDamyanov/php-calendar)
 
 A simple, framework-agnostic PHP package for generating RFC 5545-compliant .ics calendar files. Built with the philosophy that calendar generation should be straightforward, reliable, and work everywhere.
+
+## 🔗 Recommended Projects
+
+- 🤖 **[php-chatbot](https://github.com/RumenDamyanov/php-chatbot)** - AI chat completions for PHP applications
+- 📰 **[php-feed](https://github.com/RumenDamyanov/php-feed)** - RSS and Atom feeds
+- 🌍 **[php-geolocation](https://github.com/RumenDamyanov/php-geolocation)** - Cloudflare visitor country, language, and client headers
+- 🔍 **[php-seo](https://github.com/RumenDamyanov/php-seo)** - Meta tags, structured data, and SEO helpers
+- 🗺️ **[php-sitemap](https://github.com/RumenDamyanov/php-sitemap)** - XML, HTML, text, and Google News sitemaps
+- 👤 **[php-vcard](https://github.com/RumenDamyanov/php-vcard)** - vCard contact files for PHP applications
 
 ## Philosophy
 
@@ -187,10 +200,16 @@ public function downloadEvent(): Response
 
 ```bash
 # Install dependencies
-composer install
+composer update
 
 # Run tests
 composer test
+
+# Run tests with coverage
+composer coverage
+
+# Generate an HTML coverage report
+composer coverage-html
 
 # Run static analysis
 composer analyze
@@ -199,7 +218,7 @@ composer analyze
 composer style
 
 # Fix code style
-composer style-fix
+composer fix
 
 # Run all quality checks
 composer quality

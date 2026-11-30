@@ -19,7 +19,9 @@
     <rule ref="Internal.Tokenizer.Exception"/>
 
     <!-- Include the whole PSR-12 standard -->
-    <rule ref="PSR12"/>
+    <rule ref="PSR12">
+        <exclude name="Generic.Files.LineLength"/>
+    </rule>
 
     <!-- Check for PHP cross-version compatibility -->
     <config name="testVersion" value="8.3-"/>

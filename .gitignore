@@ -42,3 +42,8 @@ build/
 *.swp
 *.bak
 *.tmp
+/wiki/
+/.ai/
+/.cursor/
+.phpunit.cache/
+.phpstan.cache/

@@ -22,19 +22,21 @@
         }
     ],
     "require": {
-        "php": "^8.3"
+        "php": ">=8.3"
     },
     "require-dev": {
         "pestphp/pest": "^4.0 || ^5.3",
-        "phpstan/phpstan": "^2.0",
+        "phpstan/phpstan": "^2.1",
         "phpstan/phpstan-strict-rules": "^2.0",
-        "squizlabs/php_codesniffer": "^3.0 || ^4.0",
-        "friendsofphp/php-cs-fixer": "^3.0"
+        "phpunit/phpunit": "^12.0",
+        "squizlabs/php_codesniffer": "^4.0"
     },
     "config": {
         "allow-plugins": {
             "pestphp/pest-plugin": true
-        }
+        },
+        "sort-packages": true,
+        "optimize-autoloader": true
     },
     "autoload": {
         "psr-4": {
@@ -43,18 +45,29 @@
     },
     "scripts": {
         "test": "pest",
-        "test-coverage": "pest --coverage",
-        "test-coverage-html": "pest --coverage-html coverage",
-        "analyze": "phpstan analyse",
-        "style": "phpcs",
-        "style-fix": "php-cs-fixer fix",
+        "coverage": "pest --coverage",
+        "coverage-html": "pest --coverage-html=build/coverage-html --coverage-clover=coverage.xml",
+        "analyze": "phpstan analyse --configuration=phpstan.neon",
+        "style": "phpcs --standard=phpcs.xml src tests",
+        "style-fix": "phpcbf --standard=phpcs.xml src tests",
         "quality": [
-            "@style",
+            "@test",
             "@analyze",
-            "@test"
+            "@style"
         ],
-        "ci": [
-            "@quality"
-        ]
-    }
+        "fix": "@style-fix"
+    },
+    "type": "library",
+    "minimum-stability": "stable",
+    "prefer-stable": true,
+    "homepage": "https://github.com/RumenDamyanov/php-calendar",
+    "keywords": [
+        "php",
+        "calendar",
+        "ics",
+        "icalendar",
+        "rfc5545",
+        "laravel",
+        "symfony"
+    ]
 }
