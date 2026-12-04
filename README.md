@@ -9,6 +9,13 @@
 
 A simple, framework-agnostic PHP package for generating RFC 5545-compliant .ics calendar files. Built with the philosophy that calendar generation should be straightforward, reliable, and work everywhere.
 
+## 📦 Part of the Calendar Family
+
+- 🐘 **[php-calendar](https://github.com/RumenDamyanov/php-calendar)** - PHP 8.3+ implementation (this package)
+- 🦀 **[rust-calendar](https://github.com/RumenDamyanov/rust-calendar)** - Rust implementation
+
+There is no Go or npm calendar package. Each repository documents its own methods.
+
 ## 🔗 Recommended Projects
 
 - 🤖 **[php-chatbot](https://github.com/RumenDamyanov/php-chatbot)** - AI chat completions for PHP applications
