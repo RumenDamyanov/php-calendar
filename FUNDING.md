@@ -1,31 +1,7 @@
 # Funding
 
-If you find php-calendar useful and would like to support its development, you can do so through the following methods:
+Support this project on [Liberapay](https://liberapay.com/RumenX).
 
-## GitHub Sponsors
+[![Donate using Liberapay](https://liberapay.com/assets/widgets/donate.svg)](https://liberapay.com/RumenX/donate)
 
-You can sponsor the development of this project through GitHub Sponsors:
-
-**[Sponsor @RumenDamyanov](https://github.com/sponsors/RumenDamyanov)**
-
-## Corporate Sponsorship
-
-For corporate sponsorship opportunities, please contact us at [contact@rumenx.com](mailto:contact@rumenx.com).
-
-## Why Sponsor?
-
-Your support helps:
-
-- 🚀 Maintain and improve the project
-- 🐛 Fix bugs and add new features
-- 📚 Create better documentation
-- 🧪 Expand test coverage
-- 🔒 Ensure security updates
-
-## Recognition
-
-All sponsors will be recognized in the project's README and release notes (unless you prefer to remain anonymous).
-
----
-
-Thank you for your support! ❤️
+The button opens the donation form and does not prefill an amount. Liberapay accepts three optional query parameters on that URL: `amount`, `currency` (such as `EUR` or `USD`), and `period` (`weekly`, `monthly`, or `yearly`). For example, `https://liberapay.com/RumenX/donate?amount=5&currency=EUR&period=monthly` suggests €5 per month. The donor can still change every value.
