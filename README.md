@@ -11,7 +11,7 @@ A simple, framework-agnostic PHP package for generating RFC 5545-compliant .ics 
 
 ## 📦 Part of the Calendar Family
 
-- 🐘 **[php-calendar](https://github.com/RumenDamyanov/php-calendar)** - PHP 8.3+ implementation (this package)
+- 🐘 **[php-calendar](https://github.com/RumenDamyanov/php-calendar)** - PHP 8.4+ implementation (this package)
 - 🦀 **[rust-calendar](https://github.com/RumenDamyanov/rust-calendar)** - Rust implementation
 
 There is no Go or npm calendar package. Each repository documents its own methods.
@@ -24,6 +24,8 @@ There is no Go or npm calendar package. Each repository documents its own method
 - 🔍 **[php-seo](https://github.com/RumenDamyanov/php-seo)** - Meta tags, structured data, and SEO helpers
 - 🗺️ **[php-sitemap](https://github.com/RumenDamyanov/php-sitemap)** - XML, HTML, text, and Google News sitemaps
 - 👤 **[php-vcard](https://github.com/RumenDamyanov/php-vcard)** - vCard contact files for PHP applications
+- 🧮 **[php-assign](https://github.com/RumenDamyanov/php-assign)** - linear assignment for rectangular cost tables
+- 🔤 **[php-langid](https://github.com/RumenDamyanov/php-langid)** - language detection for text and files
 
 ## Philosophy
 
@@ -35,11 +37,11 @@ Key principles:
 - **Framework-agnostic** - No Laravel/Symfony lock-in
 - **Standards-compliant** - Follows RFC 5545 specification
 - **Simple API** - Intuitive methods that make sense
-- **Modern PHP** - Built for PHP 8.3+ with strict types
+- **Modern PHP** - Built for PHP 8.4+ with strict types
 
 ## Installation
 
-Requires **PHP 8.3** or newer.
+Requires **PHP 8.4** or newer.
 
 ```bash
 composer require rumenx/php-calendar

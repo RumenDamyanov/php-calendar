@@ -15,7 +15,7 @@ Thank you for your interest in contributing to php-calendar! We welcome contribu
 
 ### Prerequisites
 
-- PHP 8.3+
+- PHP 8.4+
 - Composer
 
 ### Installation
